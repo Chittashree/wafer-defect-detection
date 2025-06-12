@@ -1,0 +1,183 @@
+Filename,Actual Class,Prediction Score,Predicted Class
+792150.jpg,Local,1.0,none
+775353.jpg,Local,1.0,none
+793844.jpg,Local,1.0,none
+800156.jpg,Local,1.0,none
+776304.jpg,Local,1.0,none
+775678.jpg,Local,1.0,none
+779917.jpg,Local,1.0,none
+776163.jpg,Local,1.0,none
+788000.jpg,Local,1.0,none
+776212.jpg,Local,1.0,none
+777784.jpg,Local,1.0,none
+795573.jpg,Local,1.0,none
+789121.jpg,Local,1.0,none
+788091.jpg,Local,1.0,none
+786663.jpg,Local,1.0,none
+805449.jpg,Local,1.0,none
+789825.jpg,Local,1.0,none
+792182.jpg,Local,1.0,none
+789330.jpg,Local,1.0,none
+790194.jpg,Local,1.0,none
+720828.jpg,Center,1.0,none
+655870.jpg,Center,1.0,none
+727923.jpg,Center,1.0,none
+762236.jpg,Center,1.0,none
+761994.jpg,Center,1.0,none
+764463.jpg,Center,1.0,none
+807462.jpg,Center,1.0,none
+796683.jpg,Center,1.0,none
+807593.jpg,Center,1.0,none
+687416.jpg,Center,1.0,none
+680688.jpg,Center,1.0,none
+764611.jpg,Center,1.0,none
+679609.jpg,Center,1.0,none
+805199.jpg,Center,1.0,none
+774573.jpg,Center,1.0,none
+810308.jpg,Center,1.0,none
+805684.jpg,Center,1.0,none
+764536.jpg,Center,1.0,none
+764507.jpg,Center,1.0,none
+642989.jpg,Center,1.0,none
+773196.jpg,random,1.0,none
+776021.jpg,random,1.0,none
+764593.jpg,random,1.0,none
+763549.jpg,random,1.0,none
+810229.jpg,random,1.0,none
+767686.jpg,random,1.0,none
+764600.jpg,random,1.0,none
+773209.jpg,random,1.0,none
+807724.jpg,random,1.0,none
+764588.jpg,random,1.0,none
+760108.jpg,random,1.0,none
+773831.jpg,random,1.0,none
+763189.jpg,random,1.0,none
+794993.jpg,random,1.0,none
+764842.jpg,random,1.0,none
+764397.jpg,random,1.0,none
+764597.jpg,random,1.0,none
+773215.jpg,random,1.0,none
+774230.jpg,random,1.0,none
+764577.jpg,random,1.0,none
+805704.jpg,Scratch,1.0,none
+805410.jpg,Scratch,1.0,none
+804770.jpg,Scratch,1.0,none
+800525.jpg,Scratch,1.0,none
+802798.jpg,Scratch,1.0,none
+803715.jpg,Scratch,1.0,none
+803917.jpg,Scratch,1.0,none
+800769.jpg,Scratch,1.0,none
+801042.jpg,Scratch,1.0,none
+805099.jpg,Scratch,1.0,none
+807203.jpg,Scratch,1.0,none
+809185.jpg,Scratch,1.0,none
+801455.jpg,Scratch,1.0,none
+808812.jpg,Scratch,1.0,none
+804978.jpg,Scratch,1.0,none
+804521.jpg,Scratch,1.0,none
+801122.jpg,Scratch,1.0,none
+807101.jpg,Scratch,1.0,none
+800474.jpg,Scratch,1.0,none
+806591.jpg,Scratch,1.0,none
+757343.jpg,none,1.0,none
+757404.jpg,none,1.0,none
+757441.jpg,none,1.0,none
+757335.jpg,none,1.0,none
+757386.jpg,none,1.0,none
+757424.jpg,none,1.0,none
+757392.jpg,none,1.0,none
+757346.jpg,none,1.0,none
+757374.jpg,none,1.0,none
+757410.jpg,none,1.0,none
+757384.jpg,none,1.0,none
+757429.jpg,none,1.0,none
+757348.jpg,none,1.0,none
+757452.jpg,none,1.0,none
+757353.jpg,none,1.0,none
+757442.jpg,none,1.0,none
+757328.jpg,none,1.0,none
+757383.jpg,none,1.0,none
+757344.jpg,none,1.0,none
+757375.jpg,none,1.0,none
+764384.jpg,Edge Ring,1.0,none
+763874.jpg,Edge Ring,1.0,none
+683897.jpg,Edge Ring,1.0,none
+764882.jpg,Edge Ring,1.0,none
+650335.jpg,Edge Ring,1.0,none
+764155.jpg,Edge Ring,1.0,none
+764829.jpg,Edge Ring,1.0,none
+654130.jpg,Edge Ring,1.0,none
+683881.jpg,Edge Ring,1.0,none
+763984.jpg,Edge Ring,1.0,none
+673884.jpg,Edge Ring,1.0,none
+644651.jpg,Edge Ring,1.0,none
+680612.jpg,Edge Ring,1.0,none
+788336.jpg,Edge Ring,1.0,none
+645699.jpg,Edge Ring,1.0,none
+764821.jpg,Edge Ring,1.0,none
+764170.jpg,Edge Ring,1.0,none
+764103.jpg,Edge Ring,1.0,none
+649347.jpg,Edge Ring,1.0,none
+650756.jpg,Edge Ring,1.0,none
+764157.jpg,Edge Ring,1.0,none
+726359.jpg,Donut,1.0,none
+694433.jpg,Donut,1.0,none
+726620.jpg,Donut,1.0,none
+763367.jpg,Donut,1.0,none
+761154.jpg,Donut,1.0,none
+681559.jpg,Donut,1.0,none
+683999.jpg,Donut,1.0,none
+770979.jpg,Donut,1.0,none
+755041.jpg,Donut,1.0,none
+683939.jpg,Donut,1.0,none
+805595.jpg,Donut,1.0,none
+680898.jpg,Donut,1.0,none
+738205.jpg,Donut,1.0,none
+683675.jpg,Donut,1.0,none
+680918.jpg,Donut,1.0,none
+763490.jpg,Donut,1.0,none
+680244.jpg,Donut,1.0,none
+782753.jpg,Donut,1.0,none
+758427.jpg,Donut,1.0,none
+681517.jpg,Donut,1.0,none
+681771.jpg,Donut,1.0,none
+754944.jpg,near full,1.0,none
+676749.jpg,near full,1.0,none
+728696.jpg,near full,1.0,none
+763084.jpg,near full,1.0,none
+759433.jpg,near full,1.0,none
+652736.jpg,near full,1.0,none
+763166.jpg,near full,1.0,none
+767647.jpg,near full,1.0,none
+728558.jpg,near full,1.0,none
+810979.jpg,near full,1.0,none
+641334.jpg,near full,1.0,none
+804485.jpg,near full,1.0,none
+762971.jpg,near full,1.0,none
+682484.jpg,near full,1.0,none
+764601.jpg,near full,1.0,none
+654973.jpg,near full,1.0,none
+714300.jpg,near full,1.0,none
+655156.jpg,near full,1.0,none
+733946.jpg,near full,1.0,none
+810442.jpg,Edge Local,1.0,none
+809710.jpg,Edge Local,1.0,none
+810762.jpg,Edge Local,1.0,none
+811237.jpg,Edge Local,1.0,none
+810621.jpg,Edge Local,1.0,none
+810095.jpg,Edge Local,1.0,none
+810650.jpg,Edge Local,1.0,none
+810192.jpg,Edge Local,1.0,none
+810767.jpg,Edge Local,1.0,none
+810363.jpg,Edge Local,1.0,none
+810048.jpg,Edge Local,1.0,none
+809661.jpg,Edge Local,1.0,none
+810450.jpg,Edge Local,1.0,none
+810612.jpg,Edge Local,1.0,none
+810514.jpg,Edge Local,1.0,none
+811420.jpg,Edge Local,1.0,none
+810092.jpg,Edge Local,1.0,none
+810624.jpg,Edge Local,1.0,none
+810745.jpg,Edge Local,1.0,none
+810856.jpg,Edge Local,1.0,none
+811255.jpg,Edge Local,1.0,none
